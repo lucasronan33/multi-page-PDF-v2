@@ -1,0 +1,188 @@
+* {
+    font-family: "Adobe Clean", "Segoe UI", "Helvetica Neue", Roboto, sans-serif;
+    outline: 0;
+}
+
+body {
+    background: #545453;
+    color: white;
+    font-family: sans-serif;
+    padding: 10px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+fieldset {
+    width: 100%;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 15px;
+    border: 1px solid rgba(95, 95, 95, 1);
+    border-radius: 5px;
+    padding: 5px;
+    color: rgba(200, 200, 200, 1);
+    font-size: small;
+}
+
+.grupo {
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#fileName:focus {
+    background-color: rgb(69, 69, 69);
+    color: #000;
+}
+
+#btnEscolher {
+    width: 150px;
+    align-self: flex-end;
+    margin-right: 10px;
+}
+
+.btnCopiar {
+    align-self: flex-end;
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+fieldset.fieldsetPage {
+    width: 90%;
+}
+
+.divPage {
+    width: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+.divSelectAll {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.divCheckboxPaginas {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 10px;
+}
+
+.chkPaginas {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+/* Input antigo de seleção de paginas */
+/* 
+.divInputs {
+    width: 100px;
+    display: flex;
+    border-radius: 5px;
+    background-color: rgb(69, 69, 69);
+    border: rgba(116, 116, 116, 1) 1px solid;
+    color: #fff;
+    outline: 0;
+    overflow: hidden;
+}
+
+.divInputs input {
+    width: 100%;
+    margin: 0;
+    background-color: rgba(69, 69, 69, 0);
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    appearance: none;
+    outline: 0;
+}
+
+.divInputs input:focus {
+    background-color: #fff;
+    color: #000;
+}
+
+.divIncrementadores {
+    width: 35px;
+    height: 30px;
+    background-image: url(../icons/setas-incrementadores.svg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(75, 75, 75);
+    border-left: 1px solid rgba(116, 116, 116, 1);
+}
+
+.incAumentar,
+.incDiminuir {
+    width: 100%;
+    height: 50%;
+}
+
+.incAumentar:hover,
+.incDiminuir:hover {
+    background-color: rgba(255, 255, 255, 0.075);
+}
+ */
+
+#btnInserir {
+    width: 200px;
+    height: 35px;
+}
+
+input {
+    padding: 5px;
+    margin-inline: 5px;
+    border-radius: 5px;
+    background-color: rgb(69, 69, 69);
+    border: rgba(116, 116, 116, 1) 1px solid;
+    color: #fff;
+}
+
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input:focus {
+    background-color: #fff;
+    outline: initial;
+    color: #000;
+}
+
+button {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: #00000000;
+    border: 1px solid #fff;
+    color: white;
+    transition: all 0.05s ease-in-out;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+button:active {
+    background-color: #009FFF;
+    border-color: #009FFF;
+    color: #fff;
+}

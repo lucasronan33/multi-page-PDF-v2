@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" lang="pt-BR">
+  <title>Importar Links PDF</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="shortcut icon" href="./icons/icone-pdf.svg" type="image/x-icon">
+</head>
+
+<body>
+  <h1>Importar PDF</h1>
+
+  <fieldset>
+    <legend>Arquivo 1</legend>
+    <div class="grupo">
+      <legend>Caminho</legend>
+      <input id="filePath" name='filePath' type="text" placeholder="Caminho do arquivo..." />
+      <button id="btnEscolher">Escolher arquivo</button>
+    </div>
+
+    <div class="grupo">
+      <legend>Nome do arquivo</legend>
+      <input id="fileName" type="text" placeholder="Nome do arquivo" readonly />
+      <div class="btnCopiar">
+        <button id="btnCopiarNome">Copiar nome</button>
+        <button id="btnCopiarCaminho">Copiar caminho</button>
+      </div>
+    </div>
+
+    <!-- <fieldset class="fieldsetPage">
+      <legend>Inserir páginas</legend>
+      <div class="divPage">
+
+        <div class="divChkSelectAll">
+          <input type="checkbox" name="chkSelectAll" class="chkSelectAll">
+          <label for="chkSelectAll">Selecionar tudo</label>
+        </div>
+
+        <div class="divCheckboxPaginas">
+
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="1" class="inputPagina">
+            <label for="pagina1">Página 1</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="2" class="inputPagina">
+            <label for="pagina1">Página 2</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="3" class="inputPagina">
+            <label for="pagina1">Página 3</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="4" class="inputPagina">
+            <label for="pagina1">Página 4</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="5" class="inputPagina">
+            <label for="pagina1">Página 5</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="6" class="inputPagina">
+            <label for="pagina1">Página 6</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="7" class="inputPagina">
+            <label for="pagina1">Página 7</label>
+          </div>
+          <div class="chkPaginas">
+            <input type="checkbox" name="pagina1" id="8" class="inputPagina">
+            <label for="pagina1">Página 8</label>
+          </div>
+
+        </div>
+
+        
+      </div>
+    </fieldset> -->
+    <!-- <h5>tempo: <span id="timer"></span></h5> -->
+
+    <button id="btnContar">Contar Páginas</button>
+    <button id="btnInserir">Inserir</button>
+    <!-- <button id="btnReiniciar">Reiniciar Servidor</button> -->
+    <h6>log: <span id="log" name="log"></span></h6>
+  </fieldset>
+
+  <script src="./lib/CEPEngine_extensions.js"></script>
+  <script src="./lib/CSInterface.js"></script>
+  <script src="./lib/AgoraLib.js"></script>
+  <script src="./lib/Vulcan.js"></script>
+  <script src="./js/main.js"></script>
+  <!-- <script src="./js/incrementadores.js"></script> -->
+  <script src="./js/escolherArquivo.js"></script>
+  <script src="./js/obterNumeroDePaginas.js"></script>
+  <!-- <script src="./js/iniciarServer.js"></script> -->
+  <script src="./js/inserirLink.js"></script>
+  <!-- <script src="./js/selecaoCheckbox.js"></script> -->
+</body>
+
+</html>
